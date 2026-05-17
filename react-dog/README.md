@@ -1,16 +1,43 @@
-# React + Vite
+# React Dog
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+React Dog is a React and Three.js scene built with Vite, React Three Fiber, and Drei. It renders an animated dog GLB model over a full-screen background and applies custom matcap and normal textures to the model at runtime.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- React-powered Three.js rendering through `@react-three/fiber`.
+- Drei helpers for GLTF loading, texture loading, and animation playback.
+- Animated compressed dog model loaded from `public/models/dog.drc.glb`.
+- Custom dog material using a normal map and matcap texture.
+- Branch material using diffuse and normal textures.
+- Full-screen canvas with a fixed background image.
 
-## React Compiler
+## Run it
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```bash
+npm install
+npm run dev
+```
 
-## Expanding the ESLint configuration
+Then open the local URL printed by Vite.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Scripts
+
+- `npm run dev` starts the development server.
+- `npm run build` creates a production build.
+- `npm run preview` serves the production build locally.
+- `npm run lint` runs ESLint.
+
+## Files
+
+- `src/App.jsx` owns the full-screen canvas and page structure.
+- `src/components/Dog.jsx` loads the model, textures, animation, material setup, camera, and light.
+- `src/App.css` contains the page reset and section layout.
+- `public/models/dog.drc.glb` is the animated dog model.
+- `public/` also contains the background, normal maps, branch textures, icons, and matcap textures.
+
+## Useful experiment ideas
+
+- Swap `/matcap/mat-2.png` for another matcap texture.
+- Adjust the dog position or rotation in `Dog.jsx`.
+- Add `OrbitControls` if you want to inspect the model interactively.
+- Replace the fixed background image with another environment or scene backdrop.

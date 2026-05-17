@@ -1,6 +1,15 @@
 # Cube Dodger
 
-This is the first browser game in the learning path. It is intentionally small, but it already has the pieces you will use again and again in Three.js games.
+Cube Dodger is a small Three.js browser game where the player shifts between three lanes to avoid incoming cubes. It is intentionally compact, but it already has the core pieces used in larger WebGL games: a scene, camera, renderer, animation loop, collision checks, HUD state, and responsive controls.
+
+## Features
+
+- Three-lane dodging with keyboard controls and mobile touch buttons.
+- Increasing speed and spawn rate as the run goes on.
+- Score, best score, and speed multiplier HUD.
+- Collision detection with `THREE.Box3`.
+- Responsive camera positioning for mobile and desktop.
+- Local best-score persistence with `localStorage`.
 
 ## What it teaches
 
@@ -20,6 +29,12 @@ npm run dev
 ```
 
 Then open the local URL printed by the dev server.
+
+## Controls
+
+- Move left: `ArrowLeft` or `A`
+- Move right: `ArrowRight` or `D`
+- Restart after game over: `Space` or the restart button
 
 ## Files
 

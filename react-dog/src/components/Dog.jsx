@@ -11,7 +11,7 @@ const Dog = () => {
   const model = useGLTF("./models/dog.drc.glb");
 
   useThree(({ camera, gl }) => {
-    camera.position.z = 0.7;
+    camera.position.z = 0.8;
     gl.toneMapping = THREE.ReinhardToneMapping;
     gl.outputColorSpace = THREE.SRGBColorSpace;
   });
@@ -62,10 +62,11 @@ const Dog = () => {
     <>
       <primitive
         object={model.scene}
-        position={[0.2, -0.6, 0]}
+        position={[0.2, -0.5, 0]}
         rotation={[0, Math.PI / 6, 0]}
       />
       <directionalLight position={[0, 5, 5]} color="white" intensity={10} />
+      <OrbitControls />
     </>
   );
 };
