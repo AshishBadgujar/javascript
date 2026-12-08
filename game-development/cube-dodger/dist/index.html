@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cube Dodger</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23070a0f'/%3E%3Crect x='14' y='18' width='36' height='36' rx='6' fill='%232dd4bf'/%3E%3Crect x='18' y='12' width='28' height='12' rx='3' fill='%23fbbf24'/%3E%3C/svg%3E"
+    />
+    <script type="module" crossorigin src="/assets/index-ByqByIX0.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-Bgs_U8xX.css">
+  </head>
+  <body>
+    <main id="app">
+      <canvas id="gameCanvas" aria-label="Cube Dodger game canvas"></canvas>
+
+      <section class="hud" aria-label="Game status">
+        <div class="metric">
+          <span>Score</span>
+          <strong id="score">0</strong>
+        </div>
+        <div class="metric">
+          <span>Best</span>
+          <strong id="best">0</strong>
+        </div>
+        <div class="metric">
+          <span>Speed</span>
+          <strong id="speed">1x</strong>
+        </div>
+      </section>
+
+      <button class="icon-button restart" id="restartButton" aria-label="Restart game">
+        &#8635;
+      </button>
+
+      <section class="touch-controls" aria-label="Movement controls">
+        <button class="icon-button" id="leftButton" aria-label="Move left">&#8592;</button>
+        <button class="icon-button" id="rightButton" aria-label="Move right">&#8594;</button>
+      </section>
+
+      <section class="game-over" id="gameOver" aria-live="polite" hidden>
+        <h1>Game Over</h1>
+      </section>
+    </main>
+
+  </body>
+</html>
